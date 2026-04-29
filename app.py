@@ -1,6 +1,5 @@
 import streamlit as st
 import random
-from streamlit_extras.let_it_rain import rain
 
 st.set_page_config(page_title='Repaso de Ecuaciones', page_icon='➗')
 
